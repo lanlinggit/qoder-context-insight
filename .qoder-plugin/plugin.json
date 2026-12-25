@@ -1,0 +1,8 @@
+{
+  "name": "qoder-context-insight",
+  "displayName": "上下文洞察",
+  "version": "0.1.1",
+  "description": "在 Qoder 右侧面板查看会话上下文组成、时间线、代理与任务调度视图，以及 Token 与积分消耗。",
+  "author": { "name": "lanlinggit" },
+  "keywords": ["qoder-plugin", "context", "usage", "tokens", "credits", "insights"]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "qoder-context-insight",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "description": "Qoder plugin: context insight, scheduling views and consumption in a right-side panel.",
+  "scripts": {
+    "check": "node scripts/check.mjs && node scripts/test-fixtures.mjs",
+    "preview": "node scripts/preview.mjs",
+    "icons": "node scripts/gen-icon.mjs"
+  }
+}

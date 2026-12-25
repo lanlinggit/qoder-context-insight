@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>上下文洞察</title>
+  <style>/*__CSS__*/</style>
+</head>
+<body>
+  <div class="app" id="app">
+    <div class="sticky">
+      <div class="topbar">
+        <div class="brand">
+          <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="8.5" fill="none" stroke="var(--track)" stroke-width="3.4"></circle>
+            <circle cx="12" cy="12" r="8.5" fill="none" stroke="var(--accent)" stroke-width="3.4" stroke-dasharray="20.2 33.2" stroke-linecap="round" transform="rotate(-90 12 12)"></circle>
+            <circle cx="12" cy="12" r="2.4" fill="var(--text-2)"></circle>
+          </svg>
+          <h1 id="title">上下文洞察</h1>
+          <span class="updated" id="updated"></span>
+        </div>
+        <button class="btn" id="refresh" type="button">↻ <span id="refresh-label">刷新</span></button>
+      </div>
+      <div class="filters" id="filters">
+        <div class="seg" id="range-seg" role="tablist" aria-label="range"></div>
+        <div class="seg" id="source-seg" role="tablist" aria-label="source"></div>
+        <div class="seg" id="edition-seg" role="tablist" aria-label="edition"></div>
+        <span id="day-slot"></span>
+      </div>
+      <nav class="tabs" id="tabs" role="tablist">
+        <button class="tab active" type="button" data-tab="overview" role="tab" id="tab-overview" aria-selected="true">总览</button>
+        <button class="tab" type="button" data-tab="session" role="tab" id="tab-session" aria-selected="false">会话</button>
+        <button class="tab" type="button" data-tab="fleet" role="tab" id="tab-fleet" aria-selected="false">调度</button>
+      </nav>
+    </div>
+    <main class="view" id="view" aria-live="polite"></main>
+    <footer class="foot" id="foot"></footer>
+  </div>
+  <script>/*__I18N__*/</script>
+  <script>/*__CHARTS__*/</script>
+  <script>/*__APP__*/</script>
+</body>
+</html>
